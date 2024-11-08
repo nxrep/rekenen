@@ -1,0 +1,19 @@
+.mainField {
+  margin: auto;
+  border-radius: 15px;
+  width: 1100px;
+  height: 800px;
+  background-color: #39b54a;
+}
+
+.footer {
+  margin: 3px;
+  font-size: 0.9rem;
+  color: lightgray;
+  text-align: center;
+}
+
+.footerButton:hover {
+  color: white;
+  cursor: pointer;
+}

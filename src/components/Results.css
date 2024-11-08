@@ -1,0 +1,25 @@
+.results {
+  font-size: 1rem;
+  color: white;
+}
+
+.resultsTitle {
+  margin-top: 35px;
+  font-size: 5rem;
+  text-align: center;
+}
+
+.resultsTable {
+  margin: auto;
+  margin-top: 30px;
+  width: 60%;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.sumGood {
+  color: greenyellow;
+}
+.sumWrong {
+  color: lightgray;
+}

@@ -1,0 +1,25 @@
+.sums {
+  text-align: center;
+  font-size: 12rem;
+  margin-top: 200px;
+}
+
+.nextButton {
+  font-size: 4rem;
+  margin: 0 auto;
+  margin-top: 60px;
+  padding: 9px;
+  cursor: pointer;
+  display: block;
+  background-color: yellow;
+  transition-duration: 0.4s;
+}
+
+.nextButton:hover {
+  background-color: white;
+}
+
+input {
+  font-size: 12rem;
+  width: 210px;
+}
