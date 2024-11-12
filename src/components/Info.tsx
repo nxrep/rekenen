@@ -1,5 +1,5 @@
 import { ReactElement } from "react";
-import "./Info.css";
+import "./Message.css";
 
 const Info = (): ReactElement => {
   return (
