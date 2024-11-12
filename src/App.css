@@ -17,3 +17,9 @@
   color: white;
   cursor: pointer;
 }
+
+@media only screen and (max-width: 760px) {
+  .mainField {
+    width: 370px;
+  }
+}

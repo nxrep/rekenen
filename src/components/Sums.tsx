@@ -26,7 +26,7 @@ const Sums = ({ sum1, sum2, mode, buttonClicked }: Props): ReactElement => {
         {sum2}=
         <input
           id="answer"
-          type="text"
+          type="number"
           placeholder=""
           onChange={(e) => setUserInput(e.target.value)}
           autoFocus

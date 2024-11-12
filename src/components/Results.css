@@ -23,3 +23,13 @@
 .sumWrong {
   color: lightgray;
 }
+@media only screen and (max-width: 760px) {
+  .resultsTable {
+    margin-top: 6px;
+    font-size: 1.2rem;
+  }
+  .resultsTitle {
+    margin-top: 5px;
+    font-size: 2.5rem;
+  }
+}
