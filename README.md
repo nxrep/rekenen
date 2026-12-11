@@ -4,7 +4,8 @@ Simple maths application
 
 ## Demo
 
-[Try the demo on rekenen.lol](https://rekenen.lol/)
+[Try the demo on rekenen.nxdec.io](https://rekenen.nxdec.io/)
+
 
 ## Example
 
